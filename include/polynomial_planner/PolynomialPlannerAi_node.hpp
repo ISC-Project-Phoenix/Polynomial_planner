@@ -4,7 +4,7 @@
 #include <string>
 #include <vector>
 
-#include "image_geometry/pinhole_camera_model.h"
+#include "image_geometry/pinhole_camera_model.hpp"
 #include "nav_msgs/msg/path.hpp"
 #include "phnx_msgs/msg/contours.hpp"
 #include "rclcpp/rclcpp.hpp"

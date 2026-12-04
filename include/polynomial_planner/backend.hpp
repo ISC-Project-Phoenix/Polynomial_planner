@@ -6,7 +6,7 @@
 #include <string_view>
 #include <vector>
 
-#include "image_geometry/pinhole_camera_model.h"
+#include "image_geometry/pinhole_camera_model.hpp"
 #include "nav_msgs/msg/path.hpp"
 
 class Polynomial {
